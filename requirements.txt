@@ -1,0 +1,6 @@
+boto3
+botocore
+bedrock-agentcore-starter-toolkit
+strands-agents
+mcp
+requests

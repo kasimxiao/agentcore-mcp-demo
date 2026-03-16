@@ -1,0 +1,29 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "User API", "version": "1.0.0" },
+  "paths": {
+    "/user": {
+      "get": {
+        "operationId": "get_user",
+        "summary": "Query user info by user_id",
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "query",
+            "required": true,
+            "schema": { "type": "string" },
+            "description": "User ID, e.g. u001, u002, u003"
+          }
+        ],
+        "responses": { "200": { "description": "OK" } }
+      }
+    },
+    "/users": {
+      "get": {
+        "operationId": "list_users",
+        "summary": "List all users",
+        "responses": { "200": { "description": "OK" } }
+      }
+    }
+  }
+}

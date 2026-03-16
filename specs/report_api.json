@@ -1,0 +1,29 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "Report API", "version": "1.0.0" },
+  "paths": {
+    "/report": {
+      "get": {
+        "operationId": "get_report",
+        "summary": "Get monthly usage report",
+        "parameters": [
+          {
+            "name": "month",
+            "in": "query",
+            "required": true,
+            "schema": { "type": "string" },
+            "description": "Month in YYYY-MM format, e.g. 2026-03"
+          }
+        ],
+        "responses": { "200": { "description": "OK" } }
+      }
+    },
+    "/trend": {
+      "get": {
+        "operationId": "get_trend",
+        "summary": "Get usage trend across all available months",
+        "responses": { "200": { "description": "OK" } }
+      }
+    }
+  }
+}

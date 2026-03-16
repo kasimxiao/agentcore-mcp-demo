@@ -1,0 +1,15 @@
+# Generated configs (per-deployment)
+api_config.json
+gateway_config.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Temp
+/tmp/
+*.zip
